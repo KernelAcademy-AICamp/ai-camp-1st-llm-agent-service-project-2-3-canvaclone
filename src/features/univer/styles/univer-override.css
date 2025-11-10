@@ -1,0 +1,93 @@
+/* Univer Editor Override Styles */
+
+/* Ensure Univer container takes full height */
+.univer-container {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* FIX: Force Zen Editor to have proper size */
+#__editor__INTERNAL_EDITOR__ZEN_EDITOR,
+div#__editor__INTERNAL_EDITOR__ZEN_EDITOR {
+  min-width: 100px !important;
+  min-height: 20px !important;
+  width: auto !important;
+  height: auto !important;
+  position: absolute !important;
+  z-index: 10000 !important;
+  background-color: white !important;
+  border: 1px solid #007bff !important;
+  padding: 2px 4px !important;
+  font-size: 14px !important;
+  line-height: 20px !important;
+  color: black !important;
+  -webkit-text-fill-color: black !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+  overflow: visible !important;
+  pointer-events: auto !important;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  caret-color: black !important;
+  cursor: text !important;
+}
+
+/* Ensure text inside Zen Editor is visible */
+#__editor__INTERNAL_EDITOR__ZEN_EDITOR * {
+  color: black !important;
+  -webkit-text-fill-color: black !important;
+  font-size: 14px !important;
+  line-height: normal !important;
+}
+
+/* Force contenteditable to work */
+[contenteditable="true"],
+[contenteditable=""],
+[contenteditable] {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+  cursor: text !important;
+  pointer-events: auto !important;
+  z-index: 10000 !important;
+  caret-color: black !important;
+}
+
+/* Override any hidden styles */
+.univer-container [contenteditable="true"] {
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+  z-index: 10000 !important;
+}
+
+/* Fix for Univer's internal editor positioning */
+.univer-editor-container,
+.zen-editor-container,
+.univer-cell-editor {
+  z-index: 10000 !important;
+  position: relative !important;
+  pointer-events: auto !important;
+}
+
+/* Ensure input focus is visible */
+.univer-container input:focus,
+.univer-container textarea:focus,
+.univer-container [contenteditable="true"]:focus {
+  outline: 2px solid blue !important;
+  caret-color: black !important;
+  background-color: white !important;
+}
+
+/* Force all inputs to be interactive */
+.univer-container input,
+.univer-container textarea {
+  pointer-events: auto !important;
+  user-select: text !important;
+  -webkit-user-select: text !important;
+}
+
+/* Hide mouse cursor when typing */
+.univer-container.typing {
+  cursor: none;
+}
