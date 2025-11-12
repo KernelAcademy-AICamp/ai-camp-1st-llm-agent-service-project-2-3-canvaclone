@@ -1,6 +1,6 @@
 # Canva Clone - 다중 에디터 플랫폼
 
-Next.js 14 기반의 올인원 크리에이티브 에디터 플랫폼입니다. Canva의 핵심 기능을 구현하고, 다양한 전문 에디터(Excel, Word, PPT, Image, Video)를 하나의 플랫폼에 통합했습니다.
+Next.js 15 기반의 올인원 크리에이티브 에디터 플랫폼입니다. Canva의 핵심 기능을 구현하고, 다양한 전문 에디터(Excel, Word, PPT, Image, Video)를 하나의 플랫폼에 통합했습니다.
 
 ## ✨ 주요 기능
 
@@ -41,7 +41,7 @@ Next.js 14 기반의 올인원 크리에이티브 에디터 플랫폼입니다. 
 ## 🛠️ 기술 스택
 
 ### Frontend
-- **Framework**: Next.js 14 (App Router)
+- **Framework**: Next.js 15 (App Router)
 - **Canvas**: Fabric.js
 - **Office Suite**: Univer.js v0.10.14 (Sheets, Docs, Slides)
 - **Video**: Remotion, @designcombo packages
@@ -50,8 +50,8 @@ Next.js 14 기반의 올인원 크리에이티브 에디터 플랫폼입니다. 
 
 ### Backend
 - **API Framework**: Hono.js
-- **Database**: PostgreSQL (Neon) + Drizzle ORM
-- **Auth**: NextAuth.js v5 (GitHub, Google, Credentials)
+- **Database**: PostgreSQL + Drizzle ORM
+- **Auth**: NextAuth.js v5 ( Google, Kakao, Credentials)
 - **File Upload**: UploadThing
 - **Payments**: Stripe
 
